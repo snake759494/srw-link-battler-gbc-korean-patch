@@ -1,0 +1,8 @@
+work/
+*.gbc
+*.gb
+*.xdelta
+*.ttf
+*.bdf
+*.state
+__pycache__/

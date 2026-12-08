@@ -1,0 +1,12 @@
+{
+  "version": "v1.0",
+  "game": "Super Robot Taisen - Link Battler (Japan) (SGB Enhanced) (GB Compatible)",
+  "patches": [
+    {
+      "xdelta": "Super_Robot_Taisen_Link_Battler_KO_v1.0.xdelta",
+      "xdelta_hash": {"size": 119087, "md5": "78d77d4a0a0b015d89b89a7518433132", "sha1": "5a402d54e99563970cbb9827cc93c9b0d2ba6b3b", "sha256": "1940ef06ea4c2a953f632592a31653adfba4f5c6304515e09d17fff2bb8bb04c"},
+      "source": {"size": 1048576, "md5": "d710cd23e7e38023297d04e935dbebae", "sha1": "e6c715042adc4c1b52a7295e082953ada79cf95e", "sha256": "29be86393f7b139e9a30d1c1c5d20cf5aaa1f14f423423678b28e24c51c7e8dd"},
+      "result": {"size": 2097152, "md5": "0a505ffd1bd702a91b22f6759d336c1c", "sha1": "93b8a488f6302ee5771277a3c90d2380e87a44fc", "sha256": "612e5dca49f4570c38641a890407b659500aec8bbe9afe87f1e419d9d0f69fda"}
+    }
+  ]
+}
